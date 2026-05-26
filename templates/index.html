@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Caesar Cipher</title>
+</head>
+
+<body>
+
+    <h1>Caesar Cipher Encryption</h1>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="message"
+            placeholder="Enter message"
+            required
+        >
+
+        <input
+            type="number"
+            name="shift"
+            placeholder="Shift value"
+            required
+        >
+
+        <button type="submit">
+            Encrypt
+        </button>
+
+    </form>
+
+    <h2>Encrypted Message:</h2>
+
+    <p>{{ encrypted_text }}</p>
+
+    <h2>Decrypted Message:</h2>
+
+    <p>{{ decrypted_text }}</p>
+
+</body>
+
+</html>
